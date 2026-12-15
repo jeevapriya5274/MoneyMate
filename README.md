@@ -10,43 +10,43 @@ A modern personal finance management mobile app UI concept designed using Figma.
 
 ### 1. Landing page
 
-![Landing Screen](assets\Landing page.png)
+![Landing Screen](assets/Landingpage.png)
 
 ### 2. Login page
 
-![Login Screen](assets\Login page.png)
+![Login Screen](assets/Loginpage.png)
 
 ### 3. sign up
 
-![sign up Screen](assets\sign up.png)
+![sign up Screen](assets/signup.png)
 
 ### 4. dashboard
 
-![Dashboard Screen](assets\dashboard.png)
+![Dashboard Screen](assets/dashboard.png)
 
 ### 5. Transaction
 
-![Transaction](assets\Transaction.png)
+![Transaction](assets/Transaction.png)
 
 ### 6. Budjet Planner
 
-![Budget Planner](assets\Budjet Planner.png)
+![Budget Planner](assets/BudjetPlanner.png)
 
 ### 7. Savings goal
 
-![Saving goals](assets\Savings goal.png)
+![Saving goals](assets/Savingsgoal.png)
 
 ### 8. Analytics
 
-![Analytics & Settings](assets\Analytics (1).png)
+![Analytics & Settings](assets/Analytics(1).png)
 
 ### 9. notification
 
-![Notifications & Settings](assets\notification.png)
+![Notifications & Settings](assets/notification.png)
 
 ### 10. profile
 
-![Profile & Settings](assets\profile.png)
+![Profile & Settings](assets/profile.png)
 
 
 
