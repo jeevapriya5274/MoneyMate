@@ -42,7 +42,7 @@ A modern personal finance management mobile app UI concept designed using Figma.
 
 ### 9. notification
 
-![Notifications & Settings](assets/notification.png)
+![Notifications & Settings](assets\notification.png)
 
 ### 10. profile
 
