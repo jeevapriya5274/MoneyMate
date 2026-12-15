@@ -22,11 +22,11 @@ A modern personal finance management mobile app UI concept designed using Figma.
 
 ### 4. dashboard
 
-![Dashboard Screen](assets\dashboard.png)
+![Dashboard Screen](assets/dashboard.png)
 
 ### 5. Transaction
 
-![Transaction](assets\Transaction.png)
+![Transaction](assets/Transaction.png)
 
 ### 6. Budjet Planner
 
@@ -42,11 +42,11 @@ A modern personal finance management mobile app UI concept designed using Figma.
 
 ### 9. notification
 
-![Notifications & Settings](assets\notification.png)
+![Notifications & Settings](assets/notification.png)
 
 ### 10. profile
 
-![Profile & Settings](assets\profile.png)
+![Profile & Settings](assets/profile.png)
 
 
 
