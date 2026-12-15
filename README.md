@@ -22,11 +22,11 @@ A modern personal finance management mobile app UI concept designed using Figma.
 
 ### 4. dashboard
 
-![Dashboard Screen](assets/dashboard.png)
+![Dashboard Screen](assets\dashboard.png)
 
 ### 5. Transaction
 
-![Transaction](assets/Transaction.png)
+![Transaction](assets\Transaction.png)
 
 ### 6. Budjet Planner
 
@@ -46,7 +46,7 @@ A modern personal finance management mobile app UI concept designed using Figma.
 
 ### 10. profile
 
-![Profile & Settings](assets/profile.png)
+![Profile & Settings](assets\profile.png)
 
 
 
@@ -66,7 +66,7 @@ A modern personal finance management mobile app UI concept designed using Figma.
 ## Credits
 
 - **Designer:** JEEVA PRIYA
-- **GitHub:** [@YOUR_USERNAME](https://github.com/https://jeevapriya5274)
+- **GitHub:** [@jeevapriya5274](https://github.com/https://jeevapriya5274)
 - **Project:** Moneymate
 
 ## License
